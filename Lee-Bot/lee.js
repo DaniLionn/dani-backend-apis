@@ -305,7 +305,7 @@ module.exports = {
         }
 
         console.log(`[lee.js] Ready! Logged in as ${readyClient.user.tag}`);
-        require("/opt/render/project/src/utils/scripts/deploy-commands");
+        require("./deploy-commands");
 
         try {
           await setStatus();
