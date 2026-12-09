@@ -1,19 +1,20 @@
 module.exports = {
   "get/danipixel/timeticks": function (req, res) {
-    const options = {
-      timeZone: "America/Edmonton",
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-      hour: "2-digit",
-      minute: "2-digit",
-      second: "2-digit",
-      hour12: false, // Use 24-hour format
-    };
 
-    const date = new Date();
-    const timeString = date.toLocaleTimeString("en-US", options);
 
+    function getTimeWithOffset(offsetHours) {
+      const now = new Date();
+    
+      const utcTime = now.getTime() + (now.getTimezoneOffset() * 60000);
+      const targetTime = new Date(utcTime + (3600000 * offsetHours));
+      
+      return targetTime;
+  }
+
+
+    const date = getTimeWithOffset(-6); //recent changes where i live have made it so daylight savings is no longer a thing here
+    const timeString = date.toLocaleString();
+    console.log(timeString)
     const time = timeString.split(" ")[1];
     let hour = time.split(":")[0];
     const minute = time.split(":")[1];
