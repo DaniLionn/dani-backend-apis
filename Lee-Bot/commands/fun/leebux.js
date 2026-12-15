@@ -39,11 +39,7 @@ function addLeebux(userID, userData, amount, type) {
     amount = amount + leeplushies * 50;
   }
 
-  if (userID === `1405003996237795449` && type === `gamble`) {
-    amount = Math.floor(amount * 0.25);
-  }
-
-  userData.leebux = amount;
+  userData.leebux += amount;
 }
 
 module.exports = {
