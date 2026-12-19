@@ -1,4 +1,3 @@
-
 const fs = require("node:fs");
 const path = require("node:path");
 const {
@@ -199,7 +198,7 @@ module.exports = {
             else {
               if (turns === 0) {
                 turns = Math.floor(Math.random() * 3) + 2;
-                if (Math.random() <= 0.15) {
+                if (Math.random() <= 999) {
                   await client.user.setAvatar(
                     "./assets/pfps/lee_rare.jpg",
                   );
