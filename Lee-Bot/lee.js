@@ -203,6 +203,11 @@ module.exports = {
                     "./assets/pfps/lee_rare.jpg",
                   );
                   randomizeBanner();
+                                  if (Math.random() <= 1) {
+                  await client.user.setAvatar(
+                    "./assets/pfps/lee_hat.jpg",
+                  );
+                  randomizeBanner();
                 } else if (Math.random() <= 0.05) {
                   await client.user.setAvatar(
                     "./assets/pfps/scag-takeover.gif",
