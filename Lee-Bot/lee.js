@@ -1,3 +1,29 @@
+
+Logo
+Issues
+Pull requests
+Milestones
+Explore
+Donate
+
+danirs27
+/
+dani-backend-apis
+Code
+Issues
+Pull requests
+Activity
+Settings
+dani-backend-apis
+/Lee-Bot/lee.js
+danirs27
+75accf1580
+Update Lee-Bot/lee.js
+2 minutes ago
+595 lines
+18 KiB
+JavaScript
+Executable file
 const fs = require("node:fs");
 const path = require("node:path");
 const {
@@ -203,10 +229,10 @@ module.exports = {
                     "./assets/pfps/lee_rare.jpg",
                   );
                   randomizeBanner();
-                                  if (Math.random() <= 1) {
-                  await client.user.setAvatar(
-                    "./assets/pfps/lee_hat.jpg",
-                  );
+                  else if (Math.random() <= 1) {
+                    await client.user.setAvatar(
+                     "./assets/pfps/lee_hat.jpg",
+                    );
                   randomizeBanner();
                 } else if (Math.random() <= 0.05) {
                   await client.user.setAvatar(
