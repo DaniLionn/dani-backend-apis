@@ -198,13 +198,13 @@ module.exports = {
             else {
               if (turns === 0) {
                 turns = Math.floor(Math.random() * 3) + 2;
-                if (Math.random() <= 999) {
+                if (Math.random() <= 0.15) {
                   await client.user.setAvatar(
                     "./assets/pfps/lee_rare.jpg",
                   );
                   randomizeBanner();
                 }
-                  else if (Math.random() <= 1) {
+                  else if (Math.random() <= 0.10) {
                     await client.user.setAvatar(
                      "./assets/pfps/lee_hat.jpg",
                     );
